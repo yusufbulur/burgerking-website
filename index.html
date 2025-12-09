@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css"
+      integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Burger King</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <!--! header başlangıç -->
+    <header class="header">
+      <a href="#" class="logo">
+        <img src="images/burgerlogooo.png" alt="logo" />
+      </a>
+      <nav class="navbar">
+        <a href="index.html" class="active">Anasayfa</a>
+        <a href="about.html">Hakkımızda</a>
+        <a href="menu.html">Menüler</a>
+        <a href="products.html">Tatlılar</a>
+        <a href="review.html">Yorumlar</a>
+        <a href="contact.html">İletişim</a>
+        <a href="blogs.html">BK Gündem</a>
+        <a href="icerik.html">İçerikler</a>
+      </nav>
+
+      <div class="buttons">
+        <button id="search-btn">
+          <i class="fas fa-search"></i>
+        </button>
+        <button id="cart-btn">
+          <i class="fas fa-shopping-cart"></i>
+        </button>
+        <button id="menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <div class="search-form">
+        <input
+          type="text"
+          class="search-input"
+          id="search-box"
+          placeholder="Arama Yapınız"
+        />
+        <i class="fas fa-search"></i>
+      </div>
+
+      <div class="cart-items-container">
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/klasik-gurme-tavuk-menu.png" alt="menu" />
+          <div class="content">
+            <h3>Klasik Gurme Tavuk Menü</h3>
+            <div class="price">89.99 TL </div>
+          </div>
+        </div>
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/kulah-dondurma-1.png" alt="menu" />
+          <div class="content">
+            <h3>Külahta Dondurma</h3>
+            <div class="price">12 TL </div>
+          </div>
+        </div>
+        <a href="#" class="btn">Siparişi Tamamla</a>
+      </div>
+    </header>
+    <!--! header section end  -->
+
+    <!--! anasayfa başlangıç  -->
+    <section class="home" id="home">
+      <div class="content">
+        <h3>Ateş Seni Çağırıyor!</h3>
+        <p>
+
+        </p>
+        <a href="https://www.burgerking.com.tr/" class="btn">Hemen Sipariş Ver!</a>
+      </div>
+    </section>
+    <!--! anasayfa bitiş  -->
+    
+  <!--! header bitiş  -->
+
+  <!--! menu başlangıç -->
+  <section class="menu" id="menu">
+    <h1 class="heading">Menüler</h1>
+    <div class="box-container">
+      <div class="box">
+        <div class="box-head">
+          <h3 class="firsat" style="size: 30px; color: red;">İNDİRİMLİ MENÜ!!!</h3>
+          <img src="images/whopper-menu.png" alt="menu" />
+          <span class="menu-category">Fırsat Menüleri</span>
+          <h3>Whopper Menü</h3>
+          <div class="price">99.99 TL <span>129.99 TL</span></div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head">
+          <h3 class="firsat" style="size: 30px; color: red;">İNDİRİMLİ MENÜ!!!</h3>
+          <img src="images/klasik-gurme-tavuk-menu.png" alt="menu" />
+          <span class="menu-category">Fırsat Menüleri</span>
+          <h3>Klasik Gurme Tavuk Menü</h3>
+          <div class="price">109.99 TL <span>139.99TL</span></div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head">
+          <h3 class="firsat" style="size: 30px; color: red;">İNDİRİMLİ MENÜ!!!</h3>
+          <img src="images/double-whopper-menu.png" alt="menu" />
+          <span class="menu-category">Fırsat Menüleri</span>
+          <h3>Double Whopper Menü</h3>
+          <div class="price">129.99 TL <span> 149.99 TL</span></div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head">
+          <h3 class="firsat" style="size: 30px; color: red;">İNDİRİMLİ MENÜ!!!</h3>
+          <img src="images/big-king-menu.png" alt="menu" />
+          <span class="menu-category">Fırsat Menüleri</span>
+          <h3>Big Kİng Menü</h3>
+          <div class="price">109.99 TL <span>129.99 TL</span></div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="menu" id="menu">
+    <div class="box-container">
+      <div class="box">
+        <div class="box-head">
+          <img src="images/gsmenu.png" alt="menu" />
+          <span class="menu-category">Takım Menüleri</span>
+          <h3>Galatasaray Menüsü</h3>
+          <div class="price">84.99 TL</div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head">
+          <img src="images/fenermenü.jpeg" alt="menu" />
+          <span class="menu-category">Takım Menüleri</span>
+          <h3>Fenerbahçe Menüsü</h3>
+          <div class="price">84.99 TL </div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head">
+          <img src="images/besiktas.png" alt="menu" />
+          <span class="menu-category">Takım Menüleri</span>
+          <h3>BeşiktaşJK Menüsü</h3>
+          <div class="price">84.99 TL</div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head">
+          <img src="images/trabzon.png" alt="menu" />
+          <span class="menu-category">Takım Menüleri</span>
+          <h3>Trabzonspor Menüsü</h3>
+          <div class="price">84.99 TL </div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+    </div>   
+  </section>
+  <!--! 3.section  -->
+  <section class="menu" id="menu">
+    <div class="box-container">
+      <div class="box">
+        <div class="box-head">
+          <img src="images/double-big-king-menu.png" alt="menu" />
+          <span class="menu-category">Hamburger Menüsü</span>
+          <h3>Double Big King Menü</h3>
+          <div class="price">144.99 TL </div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head">
+          <img src="images/texas-smokehouse-burger-menu.png" alt="menu" />
+          <span class="menu-category">Hamburger Menü</span>
+          <h3>Texas Smokehouse Burger Menü</h3>
+          <div class="price">149.99 TL</div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head">
+          <img src="images/tavuklu-barbeku-brioche-menu.png" alt="menu" />
+          <span class="menu-category">Hamburger Menü</span>
+          <h3>Tavuklu Barbekü Brioche Menü</h3>
+          <div class="price">129.99 TL </div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head">
+          <img src="images/king-beef-burger-menu.png" alt="menu" />
+          <span class="menu-category">Hamburger Menü</span>
+          <h3>King Beef Burger Menü</h3>
+          <div class="price">129.99 TL </div>
+        </div>
+        <div class="box-bottom">
+          <a href="#" class="btn">Sepete Ekle</a>
+        </div>
+      </div>
+    </div>   
+  </section>
+    <!--! menü bitiş -->
+
+    <!--! tatlılar başlangıç-->
+    <section class="products" id="products">
+      <h1 class="heading">Tatlılar<h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <span class="title">Dondurma</span>
+            <a href="#" class="name">Külah Dondurma</a>
+          </div>
+          <div class="image">
+            <img src="images/kulah-dondurma-1.png" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">12 TL</b>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <span class="title">Dondurma</span>
+            <a href="#" class="name">Büyük Boy Sundae</a>
+          </div>
+          <div class="image">
+            <img src="images/king-sundae-1.png" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">25 TL</b>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="box dark-bg">
+          <div class="box-head">
+            <span class="title" style="color: black;">Tatlı</span>
+            <a href="#" class="name" style="color: black;">Elmalı Tatlı</a>
+          </div>
+          <div class="image">
+            <img src="images/elmali-tatli.png" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price" style="color: black;">19 TL</b>
+              <span class="amount">110gr / 300 Cal</span>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="products" id="products">
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <span class="title">Dondurma</span>
+            <a href="#" class="name">Çikolata Dolgulu Dondurma</a>
+          </div>
+          <div class="image">
+            <img src="images/cikolata-dolgulu-kornet.png" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">12 TL</b>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <span class="title">Kurabiye</span>
+            <a href="#" class="name">Cokoburger</a>
+          </div>
+          <div class="image">
+            <img src="images/burger-king-cokoburger.webp" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">29 TL</b>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="box dark-bg">
+          <div class="box-head">
+            <span class="title" style="color: black;">Tatlı</span>
+            <a href="#" class="name" style="color: black;">Elmalı Tatlı</a>
+          </div>
+          <div class="image">
+            <img src="images/bkool-1.png" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price" style="color: black;">35 TL</b>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+    </section>
+    <!--! tatlılar bitiş  -->
+
+    <!--! hakkımızda başlangıç  -->
+    <section class="about" id="about">
+      <h1 class="heading">Hakkımızda</h1>
+      <div class="row">
+        <div class="image">
+          <img src="images/burgerkinghakkımızda.jpg" alt="about" />
+        </div>
+        <div class="content">
+          <h3>BurgerKing'in Tarihçesi Nedir?</h3>
+          <p>
+            Türkiye'deki faaliyetlerine 1995 yılında ATA Grubu'na bağlı TAB Gıda Sanayi A.Ş.'nin Türkiye'deki
+            ana geliştirici ve üretici haklarını alarak bünyesine katmasıyla başlayan Burger King®, kısa sürede
+            restoran zincirlerinin halkalarını çoğaltarak, vazgeçilmez lezzetlerin adresi olmuştur.
+          </p>
+          <p>
+            Uluslararası kalite ve hijyen standartlarında üretim ve hizmete her zaman büyük bir özen gösteren 
+            TAB Gıda güvencesindeki Burger King®'in zengin olduğu kadar lezzetli ürün çeşidini geliştirmeye ve sürekli 
+            eğitime verdiği önem, bugünkü başarısındaki en önemli rolü oynamaktadır. Türkiye'de sektörünün lider markası 
+            biri olan Burger King®, bugün Türkiye genelindeki 650'den fazla restoranı ile lezzet düşkünlerine hizmet vermektedir
+          </p>
+          <p>
+            Türkiye'nin kendi sektöründe en fazla istihdam sağlayan şirketi TAB Gıda bünyesindeki Burger King®; MediaCat'in düzenlediği
+             Ipsos KMG araştırması sonuçlarına göre “Fast Food Kategorisi”nde 2011, 2012, 2013, 2015 ve yıllarında “Türkiye'nin Lovemark'ı" ve
+              2011, 2013 ve 2014 yıllarında ise "Türkiye'nin En Samimi Markası" seçilmiştir.
+          </p>
+          <p>
+            Sayısız ödüle layık görülen Burger King®, Reklamcılar Derneği ve Reklamverenler Derneği tarafından düzenlenen Effie Ödül Töreni’nde,
+            2014 yılında ses getiren "Patatesin Kralı" kampanyasıyla, zincir mağaza ve restoran kategorisinde “Gümüş Effie Ödülü'ne” layık görülmüştür.
+          </p>
+          <p>
+            Burger King® web sitesi ile Web Awards 2015'te "Food Industry" kategorisinde "Standard of Excellence Ödülü”, W3 Awards 2015'te "General Website Categories – Food and Beverage" kategorisinde "Silver Award Ödülü” ve 13. Altın Örümcek Ödül Töreni’nde “Yiyecek & İçecek ve Restaurant & Cafe” kategorisinde ikincilik ödülüne layık görülürken, 14. Altın Örümcek Web Ödülleri'nde “Restoran & Cafe” kategorisinde halkın favorisi seçilmiştir.
+          </p>
+          <p>
+            Alışveriş Merkezleri ve Yatırımcıları Derneği ve (AYD) araştırma şirketi AKADEMETRE işbirliği ile yapılan “2016 AVM'ler’de En Beğenilen ve Tercih Edilen Perakende Markaları Araştırması”'nda 1 numaralı marka seçilmiştir. 2017 yılında Mediabrands Insight tarafından yapılan “Türkiye’de Fast Food Sektörü” araştırmasında en çok tercih edilen marka, Marketing Türkiye’nin AKADEMETRE işbirliğiyle yaptığı 2017 yılı “İtibar ve Marka Değeri Performans Ölçümlemesi” araştırmasında “Fast-Food” kategorisinde marka algısını en çok yükselten kurum olarak “The One Awards Ödülü”, Alışveriş Merkezleri ve Yatırımcıları Derneği ve (AYD) araştırma şirketi AKADEMETRE işbirliği ile yapılan “AVM’lerde En Beğenilen ve Tercih Edilen Perakende Markaları” araştırmasında 1 numaralı marka, Digital Age tarafından gerçekleştirilen “GameChanger 2017” araştırmasında, tüketici gözüyle kategori bazlı en dijital markalar arasında “Zincir Restoranlar” kategorisinde birincilik, Capital ve Ekonomist Dergileri tarafından gerçekleştirilen “Fast Retail 2017/Perakendenin Hızlıları Ödüllleri” kapsamında “Türkiye’nin (Mağaza Sayısına Göre) En Büyük Fast-Food Perakende Şirketi” kategorisinde birincilik, Marketing Türkiye ile Roamler Türkiye iş birliğiyle gerçekleştirilen “Türkiye’nin En Cool Markaları” araştırması sonucu “Fast-Food” kategorisinde “En Cool Marka”, A.L.F.A. Awards’ta “Hızlı Servis Restoranları” kategorisinde müşteri deneyimini en iyi yöneten marka olarak birincilik ödülü, UFRAD Franchising Ödülleri’nde “Türkiye’nin En Büyük Franchise” ödülü, The Brand Age Dergisi ile Xsights Araştırma ve Danışmanlık iş birliğinde gerçekleştirilen "Summer Hits 2017: Yazın Sevilen Markaları” araştırmasında birincilik, Restaurant Brands International tarafından hazırlanan “Restoranların Açılış Kalitesi Endeksi” kriterine göre “Yılın Pazarlama Ödülü (Marketer of the Year)”, Kristal Elma Ödülleri’nde “Paket Servis Buz Gibi” ilanı ile “Bilboard ve Radyo” kategorisinde 2 Gümüş ödülü almıştır. 
+          </p>
+          <p>
+            2018 yılında; Whopper® ateşinin gücünü eğlenceli bir dille vurgulayan kampanyası “Ateş Seni Çağırıyooo!” ile Effie Ödülleri’nde Bronz Effie ödülüne layık görüldü. MediaCat için Ipsos tarafından yapılan “Türkiye’nin Lovemark’ları” araştırmasına göre 5. kez “Türkiye’nin En Sevilen Fast Food Markası” seçildi. Kristal Elma Yaratıcılık Ödülleri’nde “Ateş Seni Çağırıyor” kampanyasıyla FİLM-TV ve Sinema/PERAKENDE, SATIŞ, E-TİCARET kategorisinde ‘gümüş’ ödüle layık görülen Burger King®, Basın/İçecekler kategorisinde ‘kristal’ elma ödülü kazandı. Marketing Türkiye ve Roamler Türkiye iş birliğiyle gerçekleştirilen “Türkiye’nin En Cool Markaları” araştırmasında “Fast-Food” kategorisinde 3. kez “Yılın Cool Markası” oldu. Oyun tutkunları için geliştirdiği Pro Gamer menüler için hayata geçirdiği dijital pazarlama çalışmaları ile ‘’Google’da’’ örnek gösterildi.
+          </p>
+          <p>
+            2019 yılında; Marketing Türkiye ile AKADEMETRE’nin ortak düzenlediği “The ONE Awards Bütünleşik Pazarlama Ödülleri” kapsamında “Fast Food” kategorisinde ‘’Yılın İtibarlısı’’ seçildi. Alışveriş Merkezleri ve Yatırımcıları Derneği (AYD) ve AKADEMETRE Araştırma Şirketi tarafından gerçekleştirilen  “1 Numaralı Markalar Araştırması”'nda “Self Servis – Restoran” kategorisinde birinci oldu. Küresel markalar topluluğu Sustainable Brands İstanbul için Nielsen tarafından ikincisi gerçekleştirilen “Good Life Brands/İyi Yaşam Markaları Araştırması” sonuçlarına göre de “Restoran-Cafe” kategorisinde birinciliğe layık görüldü. Reklamcılar Derneği ve Reklamverenler Derneği’nin Effie Worldwide Inc. işbirliğiyle düzenlediği, pazarlama ve iletişim alanında dünyanın en zorlu ve itibarlı yarışması olarak kabul edilen Effie Türkiye Reklam Etkinliği Ödülleri’nde, EuroLeague sponsorluğu kapsamında hayata geçirdiği “Basketbolu Ateşliyoruz” kampanyası ile Altın Effie ödülüne layık görüldü. Yıldız Teknik Üniversitesi (YTÜ) İstatistik bölümünün akademik denetiminde ve raportörlüğünde gerçekleştirilen Türkiye İtibar Endeksi Araştırması'na göre Restoran sektörü “Fast Food” kategorisinde "Türkiye'nin En İtibarlı Markası” ödülüne layık görüldü. Marketing Türkiye ve AKADEMETRE iş birliğiyle düzenlenen A.L.F.A Awards ödül töreninde iki kategoride ödüle layık görüldü. 1200 kişilik halk jürisinin oyları ile "Customer Brand" seçilerek “Fast Food” kategorisinde birincilik ödülüne layık görülen Burger King®, “Çalışan Memnuniyeti Deneyimi” sektöründe Burger King® memnuniyet sıralamasında öne çıkan markalardan biri oldu. Marketing Türkiye ve Roamler Türkiye iş birliğiyle bu yıl beşincisi gerçekleştirilen “Cool Markalar Araştırması”nda Fast Food kategorisinde 4. kez ödüle layık görüldü. Felis Ödülleri’nde hayata geçirdiği ‘’Mini Flame King’’ projesi ile ‘’Promosyon Kampanyalarında Geleneksel Olmayan Ortamların Kullanımı ve Sosyal Veri & İçgörü’’ kategorilerinde ödüle layık görüldü. Ayrıca “Küçük Ölçekli, Organize Perakende, Sosyal Platform Kullanımı, Promo ve Aktivasyon Kampanyaları, Veri Çıkışlı Hedefleme ve Veriden Çıkan Ürün / Hizmet / Deneyim” kategorilerinde de hak kazanan Mini Flame King Projesi 6 başarı ödülü aldı. Kristal Elma Yaratıcılık Ödülleri’nde, Habere Gel/Hırsız ve Habere Gel/Hastane reklam filmleriyle Film-TV sinema/perakende, satış, e-ticaret kategorisinde “gümüş”, Mini Flame King/Kano, Mini Flame King/Ofis, Mini Flame King/VIP projesiyle Online Film/Perakende, Satış, E-ticaret kategorisinde “gümüş”, Mini Flame King projesiyle Açık Hava/Sektör kategorisi/Perakende – AVM – E-ticaret kategorisinde “gümüş”, Mini Flame King projesiyle Tasarım/Görsel İletişim Tasarımı/ Promosyon Malzemesi kategorisinde “bronz”, Mini Flame King projesiyle Dijital, Sosyal Medya ve Aktivasyon/Verinin Yaratıcı Kullanımı/ Sosyal Veri ve İçgörü kategorisinde “gümüş”, Mini Flame King projesiyle Dijital, Sosyal Medya ve Aktivasyon/Dijital Kampanyalar/ Diğer kategorisinde “kristal” ödüllerine layık görüldü.
+          </p>
+          <p>
+            2020 yılında; Marketing Türkiye ve AKADEMETRE iş birliğiyle düzenlenen, yıl içinde itibarını en çok artıran marka ve paydaşlarını ödüllendiren ilk ve tek etkinlik The ONE Awards Bütünleşik Pazarlama Ödülleri kapsamında ‘’Fast Food’’ kategorisinde ‘’Yılın İtibarlısı’’ seçildi.
+          </p>
+          <a href="https://www.burgerking.com.tr/hakkimizda/burger-king-hakkinda" class="btn">Daha Fazlasını Öğrenin...</a>
+        </div>
+      </div>
+    </section>
+    <!--! hakkımızda bitiş  -->
+
+    <!--! yorumlar başlangıç  -->
+    <section class="review" id="review">
+      <h1 class="heading">Kullanıcı <span>Yorumları</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <img src="images/quote.png" alt="quote" />
+          <p>
+            Genel olarak lezzet güzel ama eve sipariş verildiğinde biraz geç geliyor bu yorumdan sonra düzelteceğinize eminim onun dışında bir sıkıntı yok
+            burger king'de en sevdiğim menü patlayan lezzetler klasik gurme menü gerçekten acıktığımda baya iyi patlıyo BUMMM! .D
+          </p>
+          <img src="images/soldier.jpg" alt="avatar" class="user" />
+          <h3>Jensen Ackles</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        <div class="box">
+          <img src="images/quote.png" alt="quote" />
+          <p>
+            Lezzet olarak memnunum gerçekten burdan yemek yemeyi seviyorum sadece biraz pahalı fiyat listesini bi gözden geçirin artık. yemek getiren kurye arkadaşı 
+            çok sevdim evime davet ettim gelmedi beni görünce siparişi üzerime
+            atıp koşmaya başladı bütün içecekler üzerime döküldü yemeğim mahvoldu :/ aslında kötü bir niyetim yoktu yemeğimi berbat etmene değmezdi sadece çay içmeye davet etmiştim nys Normalde hep yediğim sevdiğim bir marka memnunum bu lezzet kıvamında devam edin.
+            ama malesef bu seferlik iki yıldız veriyorum nolur benden korkmayan olacaklarada hazır olan kuryeleri gönderirseniz sevinirim....
+
+          </p>
+          <img src="images/sins.png" alt="avatar" class="user" />
+          <h3>Johnny Jones</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          
+          </div>
+        </div>
+        <div class="box">
+          <img src="images/quote.png" alt="quote" />
+          <p>
+            Selamun Aleyküm bak benim en sevdiğim iki yemek vardır bir motoryağlı kuru iki burger king'deki 
+            dabıl vopır, bayılırım yav ve bişey diyecem bak, sayın börgır kink dabıl vopırın yanında barbekü sos 
+            göndermişiniz kardeşim özellikle yazdım sarımsaklı mayonez getirin diye bide kurye diyo ki abi görmedim valla baktım gözüne dedimki
+            gonuşma leyn..gonuşma leyn aha o ne la dedim kafasını çevirdi elimin tersiylen şamarı vurdum gönderdim 
+            bohohohoyt bu iki oldu 1 yıldız kırıyorum o yüzden onun dışında 10 numara beş yıldız böyle
+            devam. 
+          </p>
+          <img src="images/recep.jpg" alt="avatar" class="user" />
+          <h3>Recep Durden</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--! yorumlar bitiş  -->
+
+    <!--! iletişim başlangıç  -->
+    <section class="contact" id="contact">
+      <h1 class="heading">BİZİMLE İLETİŞİME GEÇİN</h1>
+      <div class="row">
+        <iframe
+          class="map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100671.47197343079!2d40.08639900583601!3d37.95417126489485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40751f038f48acf5%3A0x705e646ced087e86!2sBurger%20King!5e0!3m2!1str!2str!4v1694610972329!5m2!1str!2str"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <form>
+          <h3>Hesap Oluştur</h3>
+          <div class="inputBox">
+            <i class="fas fa-user"></i>
+            <input type="text" placeholder="Adınız Soyadınız" />
+          </div>
+          <div class="inputBox">
+            <i class="fas fa-user"></i>
+            <input type="text" placeholder="Soyadınız" />
+          </div>
+          <div class="inputBox">
+            <i class="fas fa-envelope"></i>
+            <input type="email" placeholder="Mail Adresi" />
+          </div>
+          <div class="inputBox">
+            <i class="fas fa-phone"></i>
+            <input type="number" placeholder="Telefon Numarası" />
+          </div>
+          <input type="submit" class="btn" value="Kaydol" />
+        </form>
+      </div>
+    </section>
+    <!--! İletişim Bitiş -->
+
+    <!--! bk gündem başlangıç  -->
+    <section class="blogs" id="blogs">
+      <h1 class="heading">BK Gündem</h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="image">
+            <img src="images/bigkng.jpg" alt="blog" />
+          </div>
+          <div class="content">
+            <a href="#" class="title">En çok Sevilen Big King Sosu Evde 
+              Nasıl Yapılır?</a>
+            <span> BK Tarafından 21/5/2021</span>
+            <p>
+              Lorem Ipsum Dolor Sit Amet Consectetur, Adipisicing Elit.
+              Temporibus,               
+            </p>
+            <a href="https://www.google.com/search?q=Big+King+sosu+nas%C4%B1l+yap%C4%B1l%C4%B1r%3F&sca_esv=565026230&sxsrf=AB5stBjiKPKskscT4Fcx5qKC72F82OEPPw%3A1694614332997&ei=PMMBZbq2PIGoxc8Pr-myuAs&ved=0ahUKEwi6xOWq4qeBAxUBVPEDHa-0DLcQ4dUDCBA&uact=5&oq=Big+King+sosu+nas%C4%B1l+yap%C4%B1l%C4%B1r%3F&gs_lp=Egxnd3Mtd2l6LXNlcnAiH0JpZyBLaW5nIHNvc3UgbmFzxLFsIHlhcMSxbMSxcj8yBhAAGBYYHjIGEAAYFhgeSOxaUOkBWIBNcAF4A5ABAJgBogGgAf8EqgEDMS40uAEDyAEA-AEBwgIKEAAYRxjWBBiwA8ICBBAAGEfCAgcQIxiwAhgnwgIHECMYigUYJ-IDBBgAIEGIBgGQBgg&sclient=gws-wiz-serp" class="btn">Daha Fazla Gör</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <img src="images/helal.jpg" alt="blog" />
+          </div>
+          <div class="content">
+            <a href="#" class="title">Burger King At Etimi Kullanıyor? Önemli Açıklama!</a>
+            <span>BK Tarafından  10/11/2022</span>
+            <p>
+              Lorem Ipsum Dolor Sit Amet Consectetur, Adipisicing Elit.
+              Temporibus, Laudantium!
+            </p>
+            <a href="https://www.cumhuriyet.com.tr/haber/burger-king-turkiyeden-at-eti-aciklamasi-447977#:~:text=%C3%9Cr%C3%BCnlerimizde%20y%C3%BCzde%20100%20yerli%20besi%20ve%20pili%C3%A7%20kullan%C4%B1yor.%E2%80%9D%20ifadelerini%20kulland%C4%B1." class="btn">Daha Fazla Gör</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <img src="images/bkkk.jpg" alt="blog" />
+          </div>
+          <div class="content">
+            <a href="#" class="title">Burger King Hakkında İlginç Bilgiler!
+            </a>
+            <span>BK Tarafından 27/4/2022</span>
+            <p>
+              Lorem Ipsum Dolor Sit Amet Consectetur, Adipisicing Elit.
+              Temporibus, Laudantium!
+            </p>
+            <a href="https://www.coolkarga.com/burger-king-hakkinda-ilginc-bilgiler/" class="btn">Daha Fazla Gör</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--! bk gündem bitiş  -->
+    <!-- İçerikler başlangıç -->
+    <section class="videolar">
+      <h1 class="heading"><span>İçerikler</span></h1>
+      <div class="box-container">
+          <div class="box">
+              <div class="box-head">
+                  <span class="title">İÇERİK ÜRETİCİSİ</span>
+                  <a href="https://www.youtube.com/@TunaTavus" target="_blank" class="name">Tuna Tavus</a>
+              </div>
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/I6FeSB_4ghA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <h1>Kanala Gitmek İçin İsime Tıklayınız☝️</h1>
+          </div>
+          <div class="box">
+              <div class="box-head">
+                  <span class="title">İçerik Üreticisi</span>
+                  <a href="https://www.youtube.com/@OhaaDiyorum" target="_blank" class="name">Oha Diyorum</a>
+              </div>
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/zeOrVAo1rRo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <h1>Kanala Gitmek İçin İsime Tıklayınız☝️</h1>
+          </div>
+          <div class="box">
+              <div class="box-head">
+                  <span class="title">İçerik Üreticisi</span>
+                  <a href="https://www.youtube.com/@MeryemCanOfficial " target="_blank" class="name">Meryem Can</a>
+              </div>
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/NbxBDxaF3sA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <h1>Kanala Gitmek İçin İsime Tıklayınız☝️</h1>
+          </div>
+      </div>
+  </section>
+  <!-- İçerikler bitiş -->
+
+    <!--! footer başlangıç -->
+    <section class="footer">
+      <div class="search">
+        <input type="text" class="search-input" placeholder="Aramak İçin Tıklayınız" />
+        <button class="btn btn-primary">Ara...</button>
+      </div>
+      <div class="share">
+        <a href="https://www.facebook.com/Burger.King.Turkiye/?locale=tr_TR" class="fab fa-facebook"></a>
+          <a href="https://twitter.com/BurgerKing" class="fab fa-twitter"></a>
+          <a href="https://www.instagram.com/burgerkingtr/?hl=tr" class="fab fa-instagram"></a>
+          <a href="https://www.linkedin.com/company/burger-king" class="fab fa-linkedin"></a>
+          <a href="https://tr.pinterest.com/search/pins/?q=burger%20king&rs=typed" class="fab fa-pinterest"></a>
+      </div>
+
+      <div class="links">
+        <a href="index.html"class="active">Anasayfa</a>
+        <a href="about.html">Hakkımızda</a>
+        <a href="menu.html">Menüler</a>
+        <a href="products.html">Tatlılar</a>
+        <a href="review.html">Yorumlar</a>
+        <a href="contact.html">İletişim</a>
+        <a href="blogs.html">BK Gündem</a>
+        <a href="icerik.html">İçerik</a>
+      </div>
+
+      <div class="credit">
+        Oluşturan <span>Yusuf Buğra Bulur</span> | Tüm Haklar Saklıdır
+      </div>
+    </section>
+    <!--! footer bitiş  -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

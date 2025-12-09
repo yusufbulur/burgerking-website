@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+      integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Menümüz</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <!--! header section start  -->
+    <header class="header">
+      <a href="#" class="logo">
+        <img src="images/burgerlogooo.png" alt="logo" />
+      </a>
+      <nav class="navbar">
+        <a href="index.html">Anasayfa</a>
+        <a href="about.html">Hakkımızda</a>
+        <a href="menu.html" class="active">Menüler</a>
+        <a href="products.html">Tatlılar</a>
+        <a href="review.html">Yorumlar</a>
+        <a href="contact.html">İletişim</a>
+        <a href="blogs.html">BK Gündem</a>
+        <a href="icerik.html">İçerikler</a>
+      </nav>
+
+      <div class="buttons">
+        <button id="search-btn">
+          <i class="fas fa-search"></i>
+        </button>
+        <button id="cart-btn">
+          <i class="fas fa-shopping-cart"></i>
+        </button>
+        <button id="menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <div class="search-form">
+        <input
+          type="text"
+          class="search-input"
+          id="search-box"
+          placeholder="search here"
+        />
+        <i class="fas fa-search"></i>
+      </div>
+
+      <div class="cart-items-container">
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/klasik-gurme-tavuk-menu.png" alt="menu" />
+          <div class="content">
+            <h3>Klasik Gurme Tavuk Menü</h3>
+            <div class="price">89.99 TL </div>
+          </div>
+        </div>
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="images/kulah-dondurma-1.png" alt="menu" />
+          <div class="content">
+            <h3>Külahta Dondurma</h3>
+            <div class="price">12 TL </div>
+          </div>
+        </div>
+        <a href="#" class="btn">Siparişi Tamamla</a>
+      </div>
+    </header>
+    <!--! header section end  -->
+
+    <!--! menu section start  -->
+    <section class="menu" id="menu">
+      <h1 class="heading">Menüler</h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <h3 class="firsat" style="size: 30px; color: red;">İNDİRİMLİ MENÜ!!!</h3>
+            <img src="images/whopper-menu.png" alt="menu" />
+            <span class="menu-category">Fırsat Menüleri</span>
+            <h3>Whopper Menü</h3>
+            <div class="price">99.99 TL <span>129.99 TL</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <h3 class="firsat" style="size: 30px; color: red;">İNDİRİMLİ MENÜ!!!</h3>
+            <img src="images/klasik-gurme-tavuk-menu.png" alt="menu" />
+            <span class="menu-category">Fırsat Menüleri</span>
+            <h3>Klasik Gurme Tavuk Menü</h3>
+            <div class="price">109.99 TL <span>139.99TL</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <h3 class="firsat" style="size: 30px; color: red;">İNDİRİMLİ MENÜ!!!</h3>
+            <img src="images/double-whopper-menu.png" alt="menu" />
+            <span class="menu-category">Fırsat Menüleri</span>
+            <h3>Double Whopper Menü</h3>
+            <div class="price">129.99 TL <span> 149.99 TL</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <h3 class="firsat" style="size: 30px; color: red;">İNDİRİMLİ MENÜ!!!</h3>
+            <img src="images/big-king-menu.png" alt="menu" />
+            <span class="menu-category">Fırsat Menüleri</span>
+            <h3>Big Kİng Menü</h3>
+            <div class="price">109.99 TL <span>129.99 TL</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--! 2.section  -->
+    <section class="menu" id="menu">
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <img src="images/gsmenu.png" alt="menu" />
+            <span class="menu-category">Takım Menüleri</span>
+            <h3>Galatasaray Menüsü</h3>
+            <div class="price">84.99 TL</div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/fenermenü.jpeg" alt="menu" />
+            <span class="menu-category">Takım Menüleri</span>
+            <h3>Fenerbahçe Menüsü</h3>
+            <div class="price">84.99 TL </div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/besiktas.png" alt="menu" />
+            <span class="menu-category">Takım Menüleri</span>
+            <h3>BeşiktaşJK Menüsü</h3>
+            <div class="price">84.99 TL</div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/trabzon.png" alt="menu" />
+            <span class="menu-category">Takım Menüleri</span>
+            <h3>Trabzonspor Menüsü</h3>
+            <div class="price">84.99 TL </div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+      </div>   
+    </section>
+    <!--! 3.section  -->
+    <section class="menu" id="menu">
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <img src="images/double-big-king-menu.png" alt="menu" />
+            <span class="menu-category">Hamburger Menüsü</span>
+            <h3>Double Big King Menü</h3>
+            <div class="price">144.99 TL </div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/texas-smokehouse-burger-menu.png" alt="menu" />
+            <span class="menu-category">Hamburger Menü</span>
+            <h3>Texas Smokehouse Burger Menü</h3>
+            <div class="price">149.99 TL</div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/tavuklu-barbeku-brioche-menu.png" alt="menu" />
+            <span class="menu-category">Hamburger Menü</span>
+            <h3>Tavuklu Barbekü Brioche Menü</h3>
+            <div class="price">129.99 TL </div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/king-beef-burger-menu.png" alt="menu" />
+            <span class="menu-category">Hamburger Menü</span>
+            <h3>King Beef Burger Menü</h3>
+            <div class="price">129.99 TL </div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Sepete Ekle</a>
+          </div>
+        </div>
+      </div>   
+    </section>
+    
+    <!--! menu section end  -->
+
+    <!--! footer section start  -->
+    <section class="footer">
+      <div class="search">
+        <input type="text" class="search-input" placeholder="Aramak İçin Tıklayınız" />
+        <button class="btn btn-primary">Ara...</button>
+      </div>
+      <div class="share">
+        <a href="https://www.facebook.com/Burger.King.Turkiye/?locale=tr_TR" class="fab fa-facebook"></a>
+          <a href="https://twitter.com/BurgerKing" class="fab fa-twitter"></a>
+          <a href="https://www.instagram.com/burgerkingtr/?hl=tr" class="fab fa-instagram"></a>
+          <a href="https://www.linkedin.com/company/burger-king" class="fab fa-linkedin"></a>
+          <a href="https://tr.pinterest.com/search/pins/?q=burger%20king&rs=typed" class="fab fa-pinterest"></a>
+      </div>
+
+      <div class="links">
+        <a href="index.html">Anasayfa</a>
+        <a href="about.html">Hakkımızda</a>
+        <a href="menu.html" class="active">Menüler</a>
+        <a href="products.html">Tatlılar</a>
+        <a href="review.html">Yorumlar</a>
+        <a href="contact.html">İletişim</a>
+        <a href="blogs.html">BK Gündem</a>
+        <a href="icerik.html">İçerik</a>
+      </div>
+
+      <div class="credit">
+        Oluşturan <span>Yusuf Buğra Bulur</span> |  Tüm Haklar Saklıdır
+      </div>
+    </section>
+    <!--! footer section end  -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
